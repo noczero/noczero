@@ -36,7 +36,7 @@
 
 #### Additional
 <div align="center"> 
-⏳ Year progress |█████████████████████████████▁| 97.42 %
+⏳ Year progress |█████████████████████████████▁| 97.52 %
 <</pre>
 </div>
 
